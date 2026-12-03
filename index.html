@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 Page</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <canvas id="stars" aria-hidden="true"></canvas>
+
+    <main class="content is-flex is-flex-direction-column">
+        <h1 class="animate__animated animate__fadeInDown">404</h1>
+        <h2 class="animate__animated animate__fadeIn animate__delay-1s">Page Not Found</h2>
+        <p class="animate__animated animate__fadeIn animate__delay-2s">These aren’t the droids you’re looking for.</p>
+        <button class="button js-modal-trigger animate__animated animate__fadeIn animate__delay-3s" data-target="info-modal">Activate Hyperdrive</button>
+
+        <div id="info-modal" class="modal">
+            <div class="modal-background"></div>
+            <div class="modal-card">
+                <header class="modal-card-head">
+                    <p class="modal-card-title">Site created by Jedi Master Hawkins</p>
+                    <button class="delete" aria-label="close"></button>
+                </header>
+                <section class="modal-card-body">
+                    <h3>Please Standby</h3>
+                    <p>En route to Dagobah...</p>
+                </section>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
